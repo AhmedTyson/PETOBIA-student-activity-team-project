@@ -1,4 +1,4 @@
-# <img src="https://api.iconify.design/lucide:users.svg?color=%238A2BE2" width="32" height="32" align="center" /> PETOBIA Team Project
+# <img src="https://api.iconify.design/lucide/users.svg?color=%238A2BE2" width="32" height="32" align="center" /> PETOBIA Team Project
 
 > **A multi-page responsive website for a student-run pet adoption initiative.**
 > Developed collaboratively using HTML5 and CSS3, practicing unified UI design across team-built pages.
@@ -13,7 +13,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
+## <img src="https://api.iconify.design/lucide/list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
 
 - [Overview](#overview)
 - [Pages](#-pages)
@@ -34,7 +34,7 @@ The primary goals were to practice **multi-page site architecture**, semantic HT
 
 ---
 
-## <img src="https://api.iconify.design/lucide:file-text.svg?color=%238A2BE2" width="20" height="20" align="center" /> Pages
+## <img src="https://api.iconify.design/lucide/file-text.svg?color=%238A2BE2" width="20" height="20" align="center" /> Pages
 
 | Page         | File            | Description                                                 |
 | ------------ | --------------- | ----------------------------------------------------------- |
@@ -50,7 +50,7 @@ The primary goals were to practice **multi-page site architecture**, semantic HT
 
 ---
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
 
 | Layer            | Technology                                              |
 | ---------------- | ------------------------------------------------------- |
@@ -63,7 +63,7 @@ The primary goals were to practice **multi-page site architecture**, semantic HT
 
 ---
 
-## <img src="https://api.iconify.design/lucide:palette.svg?color=%238A2BE2" width="20" height="20" align="center" /> Design Highlights
+## <img src="https://api.iconify.design/lucide/palette.svg?color=%238A2BE2" width="20" height="20" align="center" /> Design Highlights
 
 - **Pet-centric visual design** — warm, approachable palette with animal imagery throughout
 - **Mobile-first layout** — responsive grid adapts from mobile to desktop
@@ -75,7 +75,7 @@ The primary goals were to practice **multi-page site architecture**, semantic HT
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
 
 ```
 PETOBIA-student-activity-team-project/
@@ -98,7 +98,7 @@ PETOBIA-student-activity-team-project/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
 
 ```bash
 # Clone the repository
